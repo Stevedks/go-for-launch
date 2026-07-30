@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+
+# Xcode user state and build products
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+build/
+DerivedData/
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Swift Package Manager local state
+.build/
+.swiftpm/xcode/package.xcworkspace/xcuserdata/
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+Secrets.xcconfig
+*.local.xcconfig
+
+# Signing credentials and provisioning profiles
+*.p12
+*.pem
+*.key
+*.cer
+*.mobileprovision

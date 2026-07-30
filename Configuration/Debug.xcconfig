@@ -1,0 +1,7 @@
+// Shared Debug settings. The optional include keeps local credentials out of Git.
+#include? "Secrets.xcconfig"
+
+// Expose the locally supplied value to the processed Debug Info.plist.
+// This direct client is for local simulator development only.
+GENERATE_INFOPLIST_FILE = NO
+INFOPLIST_FILE = Configuration/Info.plist
